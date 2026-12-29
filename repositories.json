@@ -1,0 +1,7 @@
+[
+  {"name":"kikita-wow-voice-input","description":"Голосовой ввод в чат WoW 3.3.5a · Windows companion and Lua addon","topics":["world-of-warcraft","wow-addon","wotlk","lua","rust","speech-to-text","kikita"]},
+  {"name":"kikita-wow-who-filter","description":"Серверный поиск и фильтры вкладки Кто для WoW 3.3.5a","topics":["world-of-warcraft","wow-addon","wotlk","lua","who","kikita"]},
+  {"name":"kikita-wow-bag-sort","description":"Сортировка сумок WoW 3.3.5a с квестовыми предметами в конце","topics":["world-of-warcraft","wow-addon","wotlk","lua","inventory","kikita"]},
+  {"name":"kikita-wow-addon-center","description":"Общий центр настроек и импорт/экспорт аддонов Kikita WoW","topics":["world-of-warcraft","wow-addon","wotlk","lua","settings","kikita"]},
+  {"name":"kikita-wow-addon-manager","description":"Портативный установщик и обновление аддонов Kikita WoW для Windows","topics":["world-of-warcraft","addon-manager","windows","rust","portable","kikita"]}
+]
