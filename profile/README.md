@@ -13,12 +13,12 @@
 | Продукт | Назначение |
 |---|---|
 | [Kikita WoW Voice Input](https://github.com/kikita-wow/kikita-wow-voice-input) | Голосовой ввод текста в игровой чат |
-| Kikita WoW Who Filter | Серверный поиск и фильтры вкладки «Кто» |
-| Kikita WoW Inventory | Все сумки в одном окне и встроенная сортировка |
-| Kikita WoW Addon Center | `/kikita`, настройки и общий импорт/экспорт |
-| Kikita WoW Addon Manager | Портативная установка и обновление под Windows |
+| [Kikita WoW Who Filter](https://github.com/kikita-wow/kikita-wow-who-filter) | Серверный поиск и фильтры вкладки «Кто» |
+| [Kikita WoW Inventory](https://github.com/kikita-wow/kikita-wow-inventory) | Все сумки в одном окне и встроенная сортировка |
+| [Kikita WoW Addon Center](https://github.com/kikita-wow/kikita-wow-addon-center) | `/kikita`, настройки и общий импорт/экспорт |
+| [Kikita WoW Addon Manager](https://github.com/kikita-wow/kikita-wow-addon-manager) | Портативная установка и обновление под Windows |
 
-Voice Input перенесён в организацию с сохранением выпущенных версий. Остальные проекты готовятся к первому выпуску. Для Inventory ещё требуется проверка в клиенте 3.3.5a; автоматические тесты её не заменяют.
+Voice Input перенесён в организацию с сохранением выпущенных версий. Исходники всех пяти продуктов доступны в отдельных репозиториях; новые сборки проходят проверку перед первым общим выпуском. Для Inventory ещё требуется проверка в клиенте 3.3.5a; автоматические тесты её не заменяют.
 
 ## Пользователям
 
