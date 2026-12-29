@@ -10,7 +10,7 @@
 
 Аддоны для **World of Warcraft 3.3.5a**: голосовой ввод, поиск игроков и все сумки в одном окне.
 
-**[Скачать для Windows — 0.1.0 Beta](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/download/v0.1.0/KikitaWoWAddonManager.exe)** · [Страница релиза](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/tag/v0.1.0)
+**[Скачать для Windows — 0.1.1 Beta](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/download/v0.1.1/KikitaWoWAddonManager.exe)** · [Страница релиза](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/tag/v0.1.1)
 
 Одна портативная программа установит нужные аддоны и поможет обновлять их. Менеджер устанавливать не нужно. Сейчас доступна версия для Windows 10/11 x64; полноценная поддержка Linux запланирована для 1.0.0.
 
@@ -18,7 +18,7 @@
 
 ## Как установить
 
-1. Закройте WoW и [скачайте менеджер](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/download/v0.1.0/KikitaWoWAddonManager.exe).
+1. Закройте WoW и [скачайте менеджер](https://github.com/kikita-wow/kikita-wow-addon-manager/releases/download/v0.1.1/KikitaWoWAddonManager.exe).
 2. Запустите скачанный `KikitaWoWAddonManager.exe`.
 3. Нажмите «Папка игры» и выберите папку, в которой находится `Wow.exe`.
 4. На вкладке «Установить» отметьте **Addon Center** и нужные аддоны, затем нажмите «Установить выбранные».
