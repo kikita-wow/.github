@@ -71,5 +71,17 @@
       "ui",
       "kikita"
     ]
+  },
+  {
+    "name": "kikita-wow-advanced-login",
+    "description": "Advanced Login settings addon for the Kikita WoW Windows host",
+    "topics": [
+      "world-of-warcraft",
+      "wow-addon",
+      "wotlk",
+      "lua",
+      "login",
+      "kikita"
+    ]
   }
 ]
