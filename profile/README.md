@@ -49,7 +49,7 @@ Voice работает внутри менеджера. Установка не 
 | [Kikita WoW Who Filter](https://github.com/kikita-wow/kikita-wow-who-filter) | Все игроки онлайн в одном окне, поиск и фильтры |
 | [Kikita WoW Inventory](https://github.com/kikita-wow/kikita-wow-inventory) | Все сумки в одном окне и встроенная сортировка |
 | [Kikita WoW Addon Center](https://github.com/kikita-wow/kikita-wow-addon-center) | `/kikita`, настройки и общий импорт/экспорт |
-| [Kikita WoW UI](https://github.com/kikita-wow/kikita-wow-ui) | Общие компоненты и выбор темы. По умолчанию используется Kikita Dark, без UI аддоны используют нативное оформление |
+| [Kikita WoW UI](https://github.com/kikita-wow/kikita-wow-ui) | Общие компоненты, выбор темы и размера интерфейса. По умолчанию используется Kikita Dark, без UI аддоны используют нативное оформление |
 | [Kikita WoW Advanced Login](https://github.com/kikita-wow/kikita-wow-advanced-login) | Настройки запоминания пароля и автоматического входа для общего хоста. Windows Beta |
 
 Настройки общие для персонажей и миров одного аккаунта WoW. Для другого аккаунта или клиента используйте экспорт/импорт через `/kikita`.
