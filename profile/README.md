@@ -46,7 +46,7 @@ Voice работает внутри менеджера. Установка не 
 | Продукт | Назначение |
 |---|---|
 | [Kikita WoW Voice Input](https://github.com/kikita-wow/kikita-wow-voice-input) | Голосовой ввод текста в игровой чат |
-| [Kikita WoW Who Filter](https://github.com/kikita-wow/kikita-wow-who-filter) | Серверный поиск и фильтры вкладки «Кто» |
+| [Kikita WoW Who Filter](https://github.com/kikita-wow/kikita-wow-who-filter) | Все игроки онлайн в одном окне, поиск и фильтры |
 | [Kikita WoW Inventory](https://github.com/kikita-wow/kikita-wow-inventory) | Все сумки в одном окне и встроенная сортировка |
 | [Kikita WoW Addon Center](https://github.com/kikita-wow/kikita-wow-addon-center) | `/kikita`, настройки и общий импорт/экспорт |
 | [Kikita WoW UI](https://github.com/kikita-wow/kikita-wow-ui) | Общие компоненты и выбор темы. По умолчанию используется Kikita Dark, без UI аддоны используют нативное оформление |
